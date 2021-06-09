@@ -1,0 +1,2 @@
+# Minimal dependency list for SideQuest Forge helpers.
+# Most helpers rely on the standard library so this stays light.
