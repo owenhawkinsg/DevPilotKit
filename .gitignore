@@ -1,0 +1,9 @@
+# Ignore hobbyist outputs and caches
+logs/
+*.log
+.DS_Store
+sideflow.current.json
+__pycache__/
+*.pyc
+AGENTS.md
+sideflow.log
